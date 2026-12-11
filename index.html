@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Master - Online Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- WELCOME SCREEN -->
+        <div id="welcome-screen">
+
+            <h1>🧠 Quiz Master</h1>
+
+            <p>Welcome to the Ultimate Quiz Challenge!</p>
+
+            <p>Test your knowledge and win points!</p>
+
+            <button onclick="startQuiz()">
+                Start Quiz 🚀
+            </button>
+
+        </div>
+
+
+        <!-- QUIZ SCREEN -->
+        <div id="quiz-screen" class="hidden">
+
+            <!-- TIMER AND SCORE -->
+            <div class="top-bar">
+
+                <span id="question-number">
+                    Question 1 / 5
+                </span>
+
+                <span id="timer">
+                    ⏱️ 15s
+                </span>
+
+                <span id="score">
+                    Score: 0
+                </span>
+
+            </div>
+
+
+            <!-- PROGRESS BAR -->
+            <div class="progress-container">
+
+                <div id="progress-bar"></div>
+
+            </div>
+
+
+            <!-- QUESTION -->
+            <h2 id="question">
+                Question goes here
+            </h2>
+
+
+            <!-- ANSWER OPTIONS -->
+            <div id="options"></div>
+
+
+            <!-- NEXT BUTTON -->
+            <button
+                id="next-btn"
+                onclick="nextQuestion()"
+                disabled
+            >
+                Next Question ➡️
+            </button>
+
+        </div>
+
+
+        <!-- RESULT SCREEN -->
+        <div id="result-screen" class="hidden">
+
+            <h1>🎉 Quiz Completed!</h1>
+
+            <h2 id="final-score">
+                Your Score: 0 / 5
+            </h2>
+
+            <p id="message">
+                Great job!
+            </p>
+
+            <button onclick="restartQuiz()">
+                Play Again 🔄
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONFETTI ANIMATION CONTAINER -->
+    <div id="confetti-container"></div>
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
